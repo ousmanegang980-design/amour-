@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F8F3EC;
+  --color-beige: #E9DCCD;
+  --color-rose: #E8C9CD;
+  --color-burgundy: #7A2945;
+  --color-burgundy-deep: #5E1E34;
+  --color-brown: #5A4542;
+  --color-ink: #382725;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F8F3EC;
+    color: #5A4542;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-serif-editorial {
+    font-family: var(--font-serif);
+    color: #382725;
+  }
+}
+
+/* Balanced headlines without orphan trailing words */
+.text-balance {
+  text-wrap: balance;
+}
+
+/* 3D perspective helpers for the realistic ebook mockup */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Subtle custom scrollbar for thumbnail/chapter strips */
+.editorial-scroll::-webkit-scrollbar {
+  height: 5px;
+  width: 5px;
+}
+.editorial-scroll::-webkit-scrollbar-track {
+  background: rgba(233, 220, 205, 0.4);
+  border-radius: 9999px;
+}
+.editorial-scroll::-webkit-scrollbar-thumb {
+  background: rgba(122, 41, 69, 0.35);
+  border-radius: 9999px;
+}
+
+/* Subtle animated specular sheen for editorial CTA buttons */
+@keyframes ctaShine {
+  0% { transform: translateX(-140%) skewX(-22deg); }
+  38%, 100% { transform: translateX(240%) skewX(-22deg); }
+}
+
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 48%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transform: translateX(-140%) skewX(-22deg);
+  animation: ctaShine 4.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Respect prefers-reduced-motion globally */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn-shine::after {
+    animation: none;
+    display: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
