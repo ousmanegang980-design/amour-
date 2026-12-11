@@ -1,23 +1,23 @@
 import React, { useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { CHAPTERS, FOUR_STEPS } from '../data/guideData';
+import { CHAPTERS, FOUR_STEPS } from './guideData';
 import { PetalDivider, RosePetal } from './BotanicalIllustrations';
 
 const STEP_ILLUSTRATIONS: Record<string, { src: string; alt: string }> = {
   comprendre: {
-    src: '/src/assets/images/step_comprendre_art_1796582944609.jpg',
+    src: '/step_comprendre_art_1796582944609.jpg',
     alt: 'Illustration aquarelle d’une fenêtre ouverte vers la lumière du matin et des pétales de rose',
   },
   distance: {
-    src: '/src/assets/images/step_distance_art_1796582945167.jpg',
+    src: '/step_distance_art_1796582945167.jpg',
     alt: 'Illustration aquarelle d’un sentier calme bordé de fleurs vers un horizon apaisé',
   },
   reconstruire: {
-    src: '/src/assets/images/step_reconstruire_art_1796582945983.jpg',
+    src: '/step_reconstruire_art_1796582945983.jpg',
     alt: 'Illustration aquarelle d’un vase artisanal portant de jeunes rameaux d’olivier et des roses',
   },
   proteger: {
-    src: '/src/assets/images/step_proteger_art_1796582945295.jpg',
+    src: '/step_proteger_art_1796582945295.jpg',
     alt: 'Illustration aquarelle d’une couronne lumineuse de roses et d’eucalyptus protégeant la clarté',
   },
 };

@@ -1,16 +1,16 @@
 import React from 'react';
 import { motion, useReducedMotion, useScroll, useSpring } from 'motion/react';
-import { AudienceAndAuthorSection } from './components/AudienceAndAuthorSection';
-import { FaqSection } from './components/FaqSection';
-import { Footer } from './components/Footer';
-import { FourStepsSection } from './components/FourStepsSection';
-import { GuideContentsSection } from './components/GuideContentsSection';
-import { HeroSection } from './components/HeroSection';
-import { IdentificationSection } from './components/IdentificationSection';
-import { JournalShowcaseSection } from './components/JournalShowcaseSection';
-import { Navbar } from './components/Navbar';
-import { PdfPreviewSection } from './components/PdfPreviewSection';
-import { PurchaseSection } from './components/PurchaseSection';
+import { AudienceAndAuthorSection } from './AudienceAndAuthorSection';
+import { FaqSection } from './FaqSection';
+import { Footer } from './Footer';
+import { FourStepsSection } from './FourStepsSection';
+import { GuideContentsSection } from './GuideContentsSection';
+import { HeroSection } from './HeroSection';
+import { IdentificationSection } from './IdentificationSection';
+import { JournalShowcaseSection } from './JournalShowcaseSection';
+import { Navbar } from './Navbar';
+import { PdfPreviewSection } from './PdfPreviewSection';
+import { PurchaseSection } from './PurchaseSection';
 
 export default function App() {
   const prefersReducedMotion = useReducedMotion();

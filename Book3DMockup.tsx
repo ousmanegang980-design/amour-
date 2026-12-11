@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
-import { extractPdfCrop, PDF_CROPS } from '../services/pdfRenderer';
+import { extractPdfCrop, PDF_CROPS } from './pdfRenderer';
 import { RosePetal } from './BotanicalIllustrations';
 
 export function Book3DMockup() {

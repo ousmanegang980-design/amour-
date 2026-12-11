@@ -9,10 +9,10 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { CHAPTERS, GUIDE_FEATURES, GUIDE_STATS } from '../data/guideData';
+import { CHAPTERS, GUIDE_FEATURES, GUIDE_STATS } from './guideData';
 import { PetalDivider } from './BotanicalIllustrations';
 
-const BOTANICAL_BG_URL = '/src/assets/images/botanical_petals_backdrop_1796565168882.jpg';
+const BOTANICAL_BG_URL = '/botanical_petals_backdrop_1796565168882.jpg';
 
 const FEATURE_ICONS = [
   BookOpen,

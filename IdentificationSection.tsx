@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { CheckCircle2, ChevronDown } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { SITUATIONS } from '../data/guideData';
+import { SITUATIONS } from './guideData';
 import { PetalDivider } from './BotanicalIllustrations';
 
-const REFLECTION_PHOTO_URL = '/src/assets/images/reflection_sunset_scene_1796565167774.jpg';
+const REFLECTION_PHOTO_URL = '/reflection_sunset_scene_1796565167774.jpg';
 
 export function IdentificationSection() {
   const prefersReducedMotion = useReducedMotion();

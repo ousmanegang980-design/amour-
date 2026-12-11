@@ -1,8 +1,8 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, X, ZoomIn } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { PREVIEW_PAGES } from '../data/guideData';
-import { renderPdfPage } from '../services/pdfRenderer';
+import { PREVIEW_PAGES } from './guideData';
+import { renderPdfPage } from './pdfRenderer';
 import { PetalDivider } from './BotanicalIllustrations';
 
 export function PdfPreviewSection() {

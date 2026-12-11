@@ -4,7 +4,7 @@ import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react'
 import { Book3DMockup } from './Book3DMockup';
 import { HeartFiligree, RosePetal } from './BotanicalIllustrations';
 
-const HERO_IMAGE_URL = '/src/assets/images/hero_editorial_portrait_1796565167748.jpg';
+const HERO_IMAGE_URL = '/hero_editorial_portrait_1796565167748.jpg';
 
 export function HeroSection() {
   const prefersReducedMotion = useReducedMotion();

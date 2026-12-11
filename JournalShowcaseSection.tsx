@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Calendar, Sparkles } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { JOURNAL_PHASES } from '../data/guideData';
+import { JOURNAL_PHASES } from './guideData';
 import { PetalDivider } from './BotanicalIllustrations';
 
-const JOURNAL_FLATLAY_URL = '/src/assets/images/journal_editorial_flatlay_1796565167863.jpg';
+const JOURNAL_FLATLAY_URL = '/journal_editorial_flatlay_1796565167863.jpg';
 
 export function JournalShowcaseSection() {
   const prefersReducedMotion = useReducedMotion();

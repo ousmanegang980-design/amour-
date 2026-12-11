@@ -4,7 +4,7 @@ import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 
 export const OFFICIAL_PDF_URL =
-  '/assets/aistudio/Ce_n__tait_pas_de_l_amour_mais_du_contr_le.officiel_23d546ab.pdf';
+  '/Ce_n__tait_pas_de_l_amour_mais_du_contr_le.officiel_23d546ab.pdf';
 
 interface RenderedPageResult {
   dataUrl: string;

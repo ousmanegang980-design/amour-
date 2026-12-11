@@ -3,8 +3,8 @@ import { Check, Feather } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
 import { HeartFiligree, PetalDivider } from './BotanicalIllustrations';
 
-const AUDIENCE_PHOTO_URL = '/src/assets/images/audience_light_window_1796565169336.jpg';
-const AUTHOR_PORTRAIT_URL = '/src/assets/images/author_ousmane_real_pro_1796579571738.jpg';
+const AUDIENCE_PHOTO_URL = '/audience_light_window_1796565169336.jpg';
+const AUTHOR_PORTRAIT_URL = '/author_ousmane_real_pro_1796579571738.jpg';
 
 const AUDIENCE_POINTS = [
   'À toute personne qui souhaite mieux comprendre une relation difficile sans chercher de diagnostic ni d’étiquette.',

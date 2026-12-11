@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { FAQ_ITEMS } from '../data/guideData';
+import { FAQ_ITEMS } from './guideData';
 import { PetalDivider } from './BotanicalIllustrations';
 
 export function FaqSection() {
